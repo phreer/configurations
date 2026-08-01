@@ -11,7 +11,10 @@ return function()
   end
 
   require'nvim-tree'.setup {
-    on_attach = set_nvim_tree_mapping
+    on_attach = set_nvim_tree_mapping,
+    view = {
+      adaptive_size = true, -- Automatically resizes the window to fit long file names
+    },
   }
 
   local vim_map = vim.api.nvim_set_keymap
