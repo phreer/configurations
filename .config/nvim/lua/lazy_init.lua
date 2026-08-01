@@ -49,6 +49,7 @@ require("lazy").setup({
   'hrsh7th/cmp-path',     -- { name = 'path' }
   'hrsh7th/cmp-cmdline',  -- { name = 'cmdline' }
   'hrsh7th/cmp-path',     -- { name = 'path' }
+  "hrsh7th/vim-vsnip",
   {
     'hrsh7th/nvim-cmp', -- Autocompletion
     config = require('config_nvim_cmp'),
