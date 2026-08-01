@@ -5,12 +5,19 @@ return function()
       file_ignore_patterns = { ".git/*" },
       follow = true,
       hidden = true,
+      path_display = { "filename_first" },
+      layout_config = {},
     },
     pickers = {
       find_files = {
         theme = "dropdown",
-      follow = true,
-      hidden = true,
+        follow = true,
+        hidden = true,
+      },
+      buffers = {
+        theme = "dropdown",
+        ignore_current_buffer = true,
+        sort_mru = true,
       },
     },
     extensions = {
