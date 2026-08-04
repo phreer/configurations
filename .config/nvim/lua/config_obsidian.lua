@@ -19,5 +19,8 @@ return function()
     picker = {
       name = "telescope.nvim",
     },
+    note_id_func = function(title)
+      return title
+    end
   })
 end
