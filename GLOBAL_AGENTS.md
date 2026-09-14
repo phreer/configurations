@@ -1,4 +1,4 @@
-# Global AI Agent Instructions
+# Global Agent Instructions
 
 ## Instruction Precedence
 - Follow instructions in this order: system instructions, developer instructions, repository-local `AGENTS.md`, then this global file.
@@ -16,13 +16,13 @@
 
 ## Git Behavior
 - **No Proactive Pushes**: Never push code to remote Git repositories unless the user explicitly asks for it.
-- **No Proactive Commits**: Never create commits unless the user explicitly asks for one.
 - **AI Commit Attribution**: When generating commits, clearly state that the commit was authored by an AI. (e.g., Prefix the commit message with `[AI]` or include a note in the commit body).
-- **Clear Commit Messages**: When generating commit messages, clearly describe the problem the commit solves and the approach used to solve it.
+- **Clear and Consistent Commit Messages**: When generating commit messages, clearly describe the problem the commit solves and the approach used to solve it. The message should reflect the actual changes made in the commit, not just the task description. Use imperative mood and concise language.
 - **Atomic & Reviewable Commits**: Keep commits atomic and testable. Prefer one logical change per commit so each commit is easier to review.
 - **Clean Worktree Before Edits**: Before modifying code, ensure the current worktree is clean. If it is dirty, ask the user how to proceed, such as creating a temporary commit, stashing changes, or continuing directly on the dirty worktree.
 - **Protect Worktree Changes**: Never discard, overwrite, reset, or checkout away user changes unless explicitly requested.
 - **Avoid Destructive Git Operations**: Do not run destructive Git commands such as `git reset --hard`, force-push, or amend commits unless the user explicitly requests and understands the impact.
+- **Patch Generation Workflow**: Do not directly edit exported patch files. Modify the underlying source code first, then generate the patch from the source Git history with `git format-patch` or an equivalent patch export command.
 
 ## Working Style
 - **Summarize Meaningful Command Use**: When you execute non-trivial commands, briefly summarize the important commands in the final reply instead of narrating every routine step.
