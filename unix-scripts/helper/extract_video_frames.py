@@ -70,19 +70,17 @@ def main():
     parser.add_argument(
         "video",
         nargs="?",
-        default="~/Downloads/C0691.MP4",
-        help="video file to extract, default: ~/Downloads/C0691.MP4",
+        help="video file to extract",
     )
     parser.add_argument(
         "-o",
         "--output-dir",
-        default="~/Downloads/C0691_frames",
-        help="directory for output images, default: ~/Downloads/C0691_frames",
+        help="directory for output images",
     )
     args = parser.parse_args()
 
     video_path = Path(args.video).expanduser().resolve()
-    output_dir = Path(args.output_dir).expanduser().resolve()
+    output_dir = Path(args.output_dir).expanduser().resolve() if args.output_dir else video_path.parent / f"{video_path.stem}.frames"
 
     if not video_path.is_file():
         raise SystemExit(f"video file does not exist: {video_path}")
