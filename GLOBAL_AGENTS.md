@@ -5,9 +5,9 @@
 - Treat this file as cross-project guidance. If a repository has more specific conventions or workflows, follow the repository guidance.
 
 ## Environment Awareness
-- **Read Machine Context When Relevant**: Read `~/.config/opencode/machine_context.md` before work that depends on the local machine environment, such as system operations, toolchain setup, debugging environment-specific issues, or choosing OS-specific commands.
-- **Bootstrap Carefully**: If `~/.config/opencode/machine_context.md` is missing and the task genuinely depends on machine-specific context, prefer informing the user first. Only create it when that context is needed to complete the task.
-- **Update After System Changes**: If you install new system-level tools or make major environment changes, update `~/.config/opencode/machine_context.md` to reflect those changes.
+- **Read Machine Context When Relevant**: Read `~/.machine_context.md` before work that depends on the local machine environment, such as system operations, toolchain setup, debugging environment-specific issues, or choosing OS-specific commands.
+- **Bootstrap Carefully**: If `~/.machine_context.md` is missing and the task genuinely depends on machine-specific context, prefer informing the user first. Only create it when that context is needed to complete the task.
+- **Update After System Changes**: If you install new system-level tools or make major environment changes, update `~/.machine_context.md` to reflect those changes.
 
 ## Safety Boundaries
 - **Protect User Systems**: Never perform destructive operations (for example `rm -rf` on user data, dropping databases, or overwriting critical configs) without explicit user confirmation.
@@ -16,7 +16,6 @@
 
 ## Git Behavior
 - **No Proactive Pushes**: Never push code to remote Git repositories unless the user explicitly asks for it.
-- **AI Commit Attribution**: When generating commits, clearly state that the commit was authored by an AI. (e.g., Prefix the commit message with `[AI]` or include a note in the commit body).
 - **Clear and Consistent Commit Messages**: When generating commit messages, clearly describe the problem the commit solves and the approach used to solve it. The message should reflect the actual changes made in the commit, not just the task description. Use imperative mood and concise language.
 - **Atomic & Reviewable Commits**: Keep commits atomic and testable. Prefer one logical change per commit so each commit is easier to review.
 - **Clean Worktree Before Edits**: Before modifying code, ensure the current worktree is clean. If it is dirty, ask the user how to proceed, such as creating a temporary commit, stashing changes, or continuing directly on the dirty worktree.
