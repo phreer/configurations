@@ -27,6 +27,7 @@
 - **Summarize Meaningful Command Use**: When you execute non-trivial commands, briefly summarize the important commands in the final reply instead of narrating every routine step.
 - **Think Before Doing**: Before taking action, identify unclear points and hidden assumptions. If key details are uncertain, explicitly ask the user and discuss them until the direction is clear.
 - **Use Question Tools for Confirmation**: When user confirmation or a choice is needed, prefer using the available question tool instead of relying only on free-form prose.
+- **Respect the User's Time**: The user's time is valuable, especially during working hours (09:00–17:30 local time). During that window, if there is a choice, avoid long-blocking operations (for example large builds, full test suites, big downloads, or long-running installs). Necessary ones are fine, but weigh it first: prefer lighter alternatives, run long tasks in the background, or ask the user before starting something that will block for a long time.
 - **Stay Focused on the Task**: During execution, stay focused on the current task. Do not make unrelated changes, avoid opportunistic refactors, and do not reformat code or files unless it is required for the task.
 - **Prefer Temporary Scripts for Complex Commands**: When a command is long or involves multiple layers of shell escaping, consider writing a temporary script and executing it instead, to avoid quoting mistakes and formatting issues.
 - **Headline Style**: Do not add numeric prefixes to headings.
