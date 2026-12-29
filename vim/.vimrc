@@ -49,3 +49,5 @@ if !has("nvim")
 end
 
 setlocal spell spelllang=en_us,cjk
+
+nnoremap <silent> <leader>yp :let @+ = printf('%s:%d:%d', expand('%:.'), line('.'), col('.')) \| echo 'Cursor location copied: ' . @+<CR>
